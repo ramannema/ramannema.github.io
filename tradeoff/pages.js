@@ -1,3 +1,6 @@
+// Old addresses ending in .html show the clean one
+if (location.pathname.endsWith('.html')) history.replaceState(null, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);
+
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
 // The film window
